@@ -13,12 +13,14 @@ Then, install the following python libraries from pip:
 
 Installing the neovim library will fail if you have not installed python-dev. 
 
-And from there, you are good to go! It is recommended that you also add the following to your `.bashrc`:
+Now, just add these lines to your `.bashrc` and you're good to go!
 
-    alias v="python /path/to/V_folder/main.py"
+    V=/path/to/V/folder
+    export V
+    alias v="python $V/main.py"
     export NVIM_LISTEN_ADDRESS=/tmp/nvim
 
-The first makes running V more convenient, and the second allows you to run V with an external vim window for debugging purposes.
+The first makes running V more convenient, and the second allows you to run V with an external neovim window for debugging purposes with `-d`.
 
 #Windows, OS X
 
