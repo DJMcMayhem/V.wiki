@@ -2,10 +2,6 @@ Welcome to the V wiki!
 
 #Getting Started:
 
- - Installation
+ - [Installation](https://github.com/DJMcMayhem/V/wiki/Installation)
 
- - Tutorial
-
-#Language Specs
-
- - Vim differences
+ - [Tutorial](https://github.com/DJMcMayhem/V/wiki/Tutorial)
