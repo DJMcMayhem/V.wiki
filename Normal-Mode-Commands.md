@@ -1,5 +1,3 @@
-## Normal Mode
-
 | Name | Description |
 |------|-------------|
 | `é{char}` | Inserts `{char}` at cursor (`i{char}<CR>`)
