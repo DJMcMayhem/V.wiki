@@ -3,7 +3,7 @@
 
 ### Getting Started
  - [Installation](/DJMcMayhem/V/wiki/Installation)
- - [Tutorial](https://github.com/DJMcMayhem/V/wiki/Tutorial)
+ - [Tutorial](/DJMcMayhem/V/wiki/Tutorial)
 
 ### Commands
- - [Normal Mode](https://github.com/DJMcMayhem/V/wiki/Commands)
+ - [Normal Mode](/DJMcMayhem/V/wiki/Normal-Mode-Commands)
