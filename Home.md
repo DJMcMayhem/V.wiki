@@ -1,7 +1,1 @@
-Welcome to the V wiki!
-
-#Getting Started:
-
- - [Installation](https://github.com/DJMcMayhem/V/wiki/Installation)
-
- - [Tutorial](https://github.com/DJMcMayhem/V/wiki/Tutorial)
+V is an **esoteric language** inspired by **vim** and designed for **code-golfing**..
