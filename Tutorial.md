@@ -6,7 +6,7 @@ V works very different than most other tradition languages, which can make it ha
 
 If you are unfamiliar with vim, the best way to get started learning V is by learning vim. If you are on OS X or Linux, it is probably already installed for you. If you are on Windows, you can install it from [here](http://www.vim.org/download.php). Once you have vim installed, type `vimtutor` at the commandline to start learning vim. This is a ~20~ minute lesson, and goes over the basics of editing text in the vim editor.
 
-If you *are* familiar with vim, the best way to start learning V is to go over the official list of differences between V and vim. 
+If you *are* familiar with vim, the best way to start learning V is to go over the [official list of commands.](https://github.com/DJMcMayhem/V/wiki/Normal-Mode-Commands)
 
 #Sample Programs
 
