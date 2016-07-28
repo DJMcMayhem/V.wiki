@@ -1,1 +1,3 @@
-| `í` | Global replacement (`:%s/`)
+| Name | Description |
+|------|-------------|
+| `í` | Global replacement (`:%s/`) |
