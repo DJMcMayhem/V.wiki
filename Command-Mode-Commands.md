@@ -1,0 +1,1 @@
+| `í` | Global replacement (`:%s/`)
