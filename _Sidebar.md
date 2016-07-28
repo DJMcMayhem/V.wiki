@@ -7,3 +7,4 @@
 
 ### Commands
  - [Normal Mode](/DJMcMayhem/V/wiki/Normal-Mode-Commands)
+ - [Command Mode](/DJMcMayhem/V/wiki/Command-Mode-Commands)
