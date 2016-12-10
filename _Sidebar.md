@@ -7,4 +7,5 @@
 
 ### Commands
  - [Normal Mode](/DJMcMayhem/V/wiki/Normal-Mode-Commands)
+ - [Insert Mode](DJMcMayhem/V/wiki/Insert-Mode)
  - [Regex](/DJMcMayhem/V/wiki/Regexes)
