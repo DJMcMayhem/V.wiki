@@ -8,4 +8,5 @@
 ### Commands
  - [Normal Mode](/DJMcMayhem/V/wiki/Normal-Mode-Commands)
  - [Insert Mode](DJMcMayhem/V/wiki/Insert-Mode)
+ - [Motions](DJMcMayhem/V/wiki/Motions)
  - [Regex](/DJMcMayhem/V/wiki/Regexes)
