@@ -2,7 +2,7 @@ V's regex system is very similar to vim's regex system, which is very similar to
 
 #Commands
 
-There are 8 commands that use regex in V. Each one is a regex up until the first `/`. What comes after the slash depends on the command, but will either be an offset, a substitute or a sequence of V commands. Each command ends with a carriage return (enter), but if it is at the end of the program, this carriage return will be provided implicitly.
+There are 8 commands that use regex in V. Each one is a regex up until the first `/`. What comes after the slash depends on the command, but will either be an offset, a substitute or a sequence of V commands. Each command ends with a carriage return (enter), but if it is at the end of the program or a macro, this carriage return will be provided implicitly.
 
 <h2>Search</h2>
 
@@ -49,7 +49,7 @@ If you are familiar with vim's "Global" command, it is worth noting that V's glo
 
 #Magicness
 
-Vim's regex system has a feature known as *magicness*, which determines which characters need to be escaped and which ones do not. For example, with default magicness a dot character `.` matches any non-whitespace character. To match an actual `.` character, you must precede it with a backslash, and the search is
+Vim's regex system has a feature known as *magicness*, which determines which characters need to be escaped and which ones do not. For example, with default magicness a dot character `.` matches any character except for a newline. To match an actual `.` character, you must precede it with a backslash, and the search is
 
     /\.
 
