@@ -2,7 +2,7 @@ Certain commands only do things while in insert mode. A list of insert mode mapp
 
 | Name | Mnemonic | Description |
 |------|----------|-------------|
-| `¬{char1}{char2}` | `<M-,>` | Insert every character in the range `[char1 - char2]`. For example, `¬az` will insert the lowercase alphabet, and `¬ }` will insert all of printable ASCII.
+| `¬{char1}{char2}` | `<M-,>` | Insert every character in the range `[char1 - char2]`. For example, `¬az` will insert the lowercase alphabet, and `¬<C-a>}` will insert all of printable ASCII.
 
 #Repchar
 
