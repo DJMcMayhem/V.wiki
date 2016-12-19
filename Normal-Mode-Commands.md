@@ -13,4 +13,4 @@
 | `î{commands}<cr>` | `<M-N>` | Execute `{commands}` on current line. Synonym of `:norm <commands>` |
 | `­­­­­­­-­` | `<M-->` | Decrement the current count |
 | `«` | `<M-+>` | Increment the current count |
-| `Ù` | |`<M-Y>` | Duplicate the current line *below* the cursor. Directly equivalent to `Yp`
+| `Ù` | `<M-Y>` | Duplicate the current line *below* the cursor. Directly equivalent to `Yp`
