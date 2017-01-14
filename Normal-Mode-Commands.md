@@ -16,5 +16,7 @@
 | `­­­­­­­-­` | `<M-->` | Decrement the current count |
 | `«` | `<M-+>` | Increment the current count |
 | `Ù` | `<M-Y>` | Duplicate the current line *below* the cursor. Directly equivalent to `Yp`
-| `ï` | `<M-o>` | Insert a newline below the cursor **without** going into insert mode. Synonym of `o<ESC>`
-| `Ï` | `<M-O>` | Insert a newline above the cursor **without** going into insert mode. Synonym of `O<ESC>`
+| `ï` | `<M-o>` | Insert `{count}` newline below the cursor **without** going into insert mode. Synonym of `o<ESC>`
+| `Ï` | `<M-O>` | Insert `{count}` newline above the cursor **without** going into insert mode. Synonym of `O<ESC>`
+| `ð` | `<M-p>` | "Replace-paste". Paste the specified register *over* the text currently in the buffer, after the cursor position.
+| `Ð` | `<M-P>` | "Replace-PASTE". Paste the specified register *over* the text currently in the buffer, before the cursor position.
