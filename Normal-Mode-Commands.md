@@ -1,9 +1,9 @@
 | Name | Mnemonic | Description |
 |------|----------|-------------|
 | `{count}é{char}` | `<M-i>` | Insert `{char}` before cursor `{count}` times. Synonym of `{count}i{char}<esc>` |
-| `{count}É{char}` | `<M-i>` | Insert `{char}` before the first non-whitespace character in the current line `{count}` times. Synonym of `{count}I{char}<esc>` |
+| `{count}É{char}` | `<M-I>` | Insert `{char}` before the first non-whitespace character in the current line `{count}` times. Synonym of `{count}I{char}<esc>` |
 | `{count}á{char}` | `<M-a>` | Insert `{char}` after cursor `{count}` times. Synonym of `{count}a{char}<esc>` |
-| `{count}Á{char}` | `<M-a>` | Insert `{char}` after the end of the current line `{count}` times. Synonym of `{count}A{char}<esc>` |
+| `{count}Á{char}` | `<M-A>` | Insert `{char}` after the end of the current line `{count}` times. Synonym of `{count}A{char}<esc>` |
 | `{count}ä{motion}` | `<M-d>` | Create `{count}` copies of `{motion}`. Synonym of `d{motion}{count}P` |
 | `ä{motion}` | `<M-d>` | Duplicate `{motion}`. Synonym of `y{motion}{count}P` |
 | `Ä` | `<M-D>` | Duplicate line. With or without a count. Synonym of `ä_` |
