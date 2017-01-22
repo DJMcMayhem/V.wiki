@@ -47,6 +47,31 @@ The two commands are `ç` (Mnemonic: `<M-g>`) and `Ç` (Mnemonic: `<M-G>`). They
 
 If you are familiar with vim's "Global" command, it is worth noting that V's global command defaults to normal mode commands, not ex commands.
 
+#Sort
+
+Sorting in vim is done using the `:sort` command. By default, all lines are sorted by ASCII values. There are some flags that allow you to change the sorting behavior. A good overview of the available flags can be found [here](http://vimdoc.sourceforge.net/htmldoc/change.html#:sort).
+
+There is also an optional `{pattern}` that will get skipped over if matched. For example, if you have some text with letters followed by numbers, like this:
+
+    a 3
+    b 2
+    c 1
+
+If you call the default sort, this will sort the lines by the letters, because they come first. To sort the lines by the numbers, specify the pattern to skip. For example:
+
+    :sort /\a/
+
+In V the sorting command supports the same regex compression as the other commands, so this would be 
+
+    ú/á
+
+Note that you need to `/` to specify where the flags end and where the pattern starts, although you do not need the second slash like vim does.
+
+| Command | Mnemonic | Description |
+|---------|----------|-------------|
+| `ú` | `<M-z>` | Sort, but you can specify flags and/or a pattern after you call it |
+| `Ú` | `<M-Z>` | Standard sort, shortcut of `:sort<cr>`|
+
 #Magicness
 
 Vim's regex system has a feature known as *magicness*, which determines which characters need to be escaped and which ones do not. For example, with default magicness a dot character `.` matches any character except for a newline. To match an actual `.` character, you must precede it with a backslash, and the search is
@@ -102,28 +127,3 @@ Since `ä` is `<M-d>` and expands to `\d`, and `ú` is `<M-z>` and expands to `\
 | 0x85 | `\ze` |
 | 0x87 | `\{-}` |
 | 0x93 | `\zs` |
-
-#Sort
-
-Sorting in vim is done using the `:sort` command. By default, all lines are sorted by ASCII values. There are some flags that allow you to change the sorting behavior. A good overview of the available flags can be found [here](http://vimdoc.sourceforge.net/htmldoc/change.html#:sort).
-
-There is also an optional `{pattern}` that will get skipped over if matched. For example, if you have some text with letters followed by numbers, like this:
-
-    a 3
-    b 2
-    c 1
-
-If you call the default sort, this will sort the lines by the letters, because they come first. To sort the lines by the numbers, specify the pattern to skip. For example:
-
-    :sort /\a/
-
-In V the sorting command supports the same regex compression as the other commands, so this would be 
-
-    ú/á
-
-Note that you need to `/` to specify where the flags end and where the pattern starts, although you do not need the second slash like vim does.
-
-| Command | Mnemonic | Description |
-|---------|----------|-------------|
-| `ú` | `<M-z>` | Sort, but you can specify flags and/or a pattern after you call it |
-| `Ú` | `<M-Z>` | Standard sort, shortcut of `:sort<cr>`|
