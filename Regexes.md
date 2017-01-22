@@ -2,7 +2,7 @@ V's regex system is very similar to vim's regex system, which is very similar to
 
 #Commands
 
-There are 8 commands that use regex in V. Each one is a regex up until the first `/`. What comes after the slash depends on the command, but will either be an offset, a substitute or a sequence of V commands. Each command ends with a carriage return (enter), but if it is at the end of the program or a macro, this carriage return will be provided implicitly.
+There are 5 commands that use regex in V. Each one is a regex up until the first `/`. What comes after the slash depends on the command, but will either be an offset, a substitute or a sequence of V commands. Each command ends with a carriage return (enter), but if it is at the end of the program or a macro, this carriage return will be provided implicitly.
 
 <h2>Search</h2>
 
@@ -105,11 +105,23 @@ Since `ä` is `<M-d>` and expands to `\d`, and `ú` is `<M-z>` and expands to `\
 
 #Sort
 
-Sorting in vim is done using the `:sort` command. Then you have the option to specify a pattern. When this pattern is specified, every line that *doesn't* match the pattern gets sorted. But when you call `:sort` with the `r` flag, all the lines that match the pattern gets sorted instead.
+Sorting in vim is done using the `:sort` command. By default, all lines are sorted by ASCII values. There are some flags that allow you to change the sorting behavior. A good overview of the available flags can be found [here](http://vimdoc.sourceforge.net/htmldoc/change.html#:sort).
 
-To put it all together, the command generally looks like `:sort [flags] [/pattern/]`. When neither the flags nor the pattern are given to the command, all the lines will get sorted.
+There is also an optional `{pattern}` that will get skipped over if matched. For example, if you have some text with letters followed by numbers, like this:
 
-And again, V has some shortcuts to the `:sort` command.
+    a 3
+    b 2
+    c 1
+
+If you call the default sort, this will sort the lines by the letters, because they come first. To sort the lines by the numbers, specify the pattern to skip. For example:
+
+    :sort /\a/
+
+In V the sorting command supports the same regex compression as the other commands, so this would be 
+
+    ú/á
+
+Note that you need to `/` to specify where the flags end and where the pattern starts, although you do not need the second slash like vim does.
 
 | Command | Mnemonic | Description |
 |---------|----------|-------------|
