@@ -102,3 +102,16 @@ Since `ä` is `<M-d>` and expands to `\d`, and `ú` is `<M-z>` and expands to `\
 | 0x85 | `\ze` |
 | 0x87 | `\{-}` |
 | 0x93 | `\zs` |
+
+#Sort
+
+Sorting in vim is done using the `:sort` command. Then you have the option to specify a pattern. When this pattern is specified, every line that *doesn't* match the pattern gets sorted. But when you call `:sort` with the `r` flag, all the lines that match the pattern gets sorted instead.
+
+To put it all together, the command generally looks like `:sort [flags] [/pattern/]`. When neither the flags nor the pattern are given to the command, all the lines will get sorted.
+
+And again, V has some shortcuts to the `:sort` command.
+
+| Command | Mnemonic | Description |
+|---------|----------|-------------|
+| `ú` | `<M-z>` | Sort, but you can specify flags and/or a pattern after you call it |
+| `Ú` | `<M-Z>` | Standard sort, shortcut of `:sort<cr>`|
