@@ -4,6 +4,7 @@
 ### Getting Started
  - [Installation](/DJMcMayhem/V/wiki/Installation)
  - [Tutorial](/DJMcMayhem/V/wiki/Tutorial)
+ - [Verbose mode](/DJMcMayhem/V/wiki/Verbose-mode)
 
 ### Commands
  - [Normal Mode](/DJMcMayhem/V/wiki/Normal-Mode-Commands)
