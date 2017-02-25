@@ -80,4 +80,105 @@ Some Normal-mode commands can move the location of the cursor without having any
     k       " Up
     l       " Right
 
-This might seem like a very strange choice of keys. But there is actually historical precendence for using these particular keys as cursor keys! [This question](http://vi.stackexchange.com/q/9313/2920) on the Vi/Vim stack exchange covers it very nicely. 
+This might seem like a very strange choice of keys. But there is actually historical precedence for using these particular keys as cursor keys! [This question](http://vi.stackexchange.com/q/9313/2920) on the Vi/Vim stack exchange covers it very nicely.
+
+<h2>Words</h2>
+
+Another very useful motion is `w`, which will move forward one word. As far as vim is concerned, a "word" is a sequence of letters, digits and underscores. So, for example, "test_test_123_foo" is a single word, and `w` will move past all of it, but "hello.world" is three words, "hello", ".", and "world". 
+
+          hello.world foo
+    start ^    ^^     ^
+    first 'w'--||     |
+    second 'w'--|     |
+    third 'w'---------|
+
+Sometimes this behavior is not desired. In that case, you can move by *WORDS*, not *words*. In Vim, a *WORD* is any sequence of non-whitespace characters, seperated by whitespace. Going back to our previous example:
+
+          hello.world foo
+    start ^           ^
+    first 'W'---------|
+
+Other motions operate on words too. Here are all of the word-based motions:
+
+    w   " One 'word' forward
+    W   " One 'WORD' forward
+    b   " One 'word' backward
+    B   " One 'WORD' backward
+    e   " To the end of the current 'word'
+    E   " To the end of the current 'WORD'
+
+<h2>Various other motions</h2>
+
+Here are some other various motions that you will find very useful:
+
+    $   " To the end of the current line
+    |   " To the beggining of the current line
+    ^   " To the first non-whitespace character of the current line
+    +   " To the first non-whitespace character on the next line
+    -   " To the first non-whitespace character on the previous line
+    G   " To the last line in the buffer
+    H   " To the first line in the buffer (V-specific)
+    L   " To the end of the last line in the buffer (V-specific)
+
+If you are familiar with vim, you might have noticed that I recommend `|` to go the first character on the current line. In vim, it is generally recommended to use `0` instead. In V, this *sometimes* works. But in general I would highly recommend avoiding '0' because it is partially deprecated for reasons I will get into later. `|` is functionally equivalent (but more powerful).
+
+There are some more custom motions (custom as in they work in V but not in vim) that you can find [on this wiki-page](https://github.com/DJMcMayhem/V/wiki/Motions).
+
+Another set of motions that are useful are the 'f' and 't' motions. The mnemonics are "(f)ind" and "(t)il" (as in, *until*). Both of these motions take an argument, a character, and move forward until the next occurence of that character. 'f' will move the cursor *on* to that character, and 't' will move the cursor to right before that character. For example:
+
+          Hello world
+    Start ^    ^^
+    'tw' ------||
+    'fw' -------|
+
+The uppercase variations of these characters work the same, but in reverse. So 'F' will move the cursor *backwards* until the previous occurence of "char", and 'T' will move the cursor backwards until right after the previous occurence of "char".
+
+<h2>Counts</h2>
+
+One interesting thing about motions is that nearly every single one of them takes a *count*. So if you would like to move the cursor 5 keys to the right, you could do `lllll`, but it's much more efficient to do `5l`. This is something very important to remember, since the concepts of counts will come up many different times as you use V.
+
+#1.3, Operators
+
+Here is where everything comes together, and the beauty of of vim starts to really become obvious. An operator is a command that changes text, but the interesting thing is that none of them do anything on their own. For example, `d` is an operator that stands for 'delete', but on it's own, it does nothing. That's because every operator takes a motion as an argument. Let's look at some examples:
+
+    dw    " Delete a word
+    d$    " Delete everything until the end of this line
+    dfw   " Delete everyhting up to (and including) the next 'w' on this line
+    dj    " Delete one line down (this current line and the next line)
+    dl    " Delete one letter
+
+In each of these cases, the second character (or two) behaves exactly as if it was a motion, but tells the operator (d) what text to operate on. And this is the same for every operator! For example, the 'y' operator (Mnemonic '(y)ank') can do any of these things (as well as many others):
+
+    yw    " Yank a word
+    y$    " Yank everything until the end of this line
+    yfw   " Yank everyhting up to (and including) the next 'w' on this line
+    yj    " Yank one line down (this current line and the next line)
+    yl    " Yank one letter
+
+Similarly, the duplicate operator, which is `ä`, or `<M-d>` will make an extra copy of whatever the motion is. So...
+
+    äw    " Duplicate a word
+    ä$    " Duplicate everything until the end of this line
+    äfw   " Duplicate everyhting up to (and including) the next 'w' on this line
+    äj    " Duplicate one line down (this current line and the next line)
+    äl    " Duplicate one letter
+
+And you know how I said that any motion takes a count? This works the same whether the motion is an argument to an operator, or just a plain motion. So rather than:
+
+    dwdw  "Delete a word, then delete a word again
+
+You could do either of these:
+
+    2dw   " Two times, delete a word
+    d2w   " Delete two words
+
+They are functionally equivalent whether the count is before or after the operator. There are many many *many* operators in Vim (and even more in V), but here is a list of the most useful/important ones:
+
+    y     " Yank {motion} into the unnamed register
+    d     " Delete {motion} (also yanks by default)
+    c     " Delete {motion}, but enter insert mode afterwards (mnemonic "(c)hange")
+    >     " Indent {motion} with one space
+    <     " Un-indent {motion} with one space
+    ä     " Duplicate {motion} (V-specific)
+    ys    " Surround {motion} in {char} (for example, `ysW*` will surround the current WORD in in asterisks) (V-specific)
+
