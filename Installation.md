@@ -1,4 +1,4 @@
-#Linux
+# Linux
 
 First, you must install the dependencies. Unfortunately, V has more dependencies than I would like. First, make sure you have the following installed.
 
