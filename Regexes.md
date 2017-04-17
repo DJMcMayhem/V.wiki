@@ -1,6 +1,6 @@
 V's regex system is very similar to vim's regex system, which is very similar to perl's regex. A nice simple introduction to vim regex can be found at [vimregex.com](http://vimregex.com/).
 
-#Commands
+# Commands
 
 There are 5 commands that use regex in V. Each one is a regex up until the first `/`. What comes after the slash depends on the command, but will either be an offset, a substitute or a sequence of V commands. Each command ends with a carriage return (enter), but if it is at the end of the program or a macro, this carriage return will be provided implicitly.
 
@@ -47,7 +47,7 @@ The two commands are `ç` (Mnemonic: `<M-g>`) and `Ç` (Mnemonic: `<M-G>`). They
 
 If you are familiar with vim's "Global" command, it is worth noting that V's global command defaults to normal mode commands, not ex commands.
 
-#Sort
+# Sort
 
 Sorting in vim is done using the `:sort` command. By default, all lines are sorted by ASCII values. There are some flags that allow you to change the sorting behavior. A good overview of the available flags can be found [here](http://vimdoc.sourceforge.net/htmldoc/change.html#:sort).
 
@@ -71,8 +71,9 @@ Note that you need to `/` to specify where the flags end and where the pattern s
 |---------|----------|-------------|
 | `ú` | `<M-z>` | Sort, but you can specify flags and/or a pattern after you call it |
 | `Ú` | `<M-Z>` | Standard sort, shortcut of `:sort<cr>`|
+| `úú` | `<M-z><M-z>` | Sort the line |
 
-#Magicness
+# Magicness
 
 Vim's regex system has a feature known as *magicness*, which determines which characters need to be escaped and which ones do not. For example, with default magicness a dot character `.` matches any character except for a newline. To match an actual `.` character, you must precede it with a backslash, and the search is
 
@@ -106,7 +107,7 @@ Every other character requires the high-bit or preceding backslash to get specia
     \+      one or more of the previous atom
     \\	    literal backslash
 
-#Shortcuts
+# Shortcuts
 
 Certain regex idioms take several bytes, even with this more efficient method of storing alternate meanings of a character. For example, `\zs` and `\ze` (or with the high-bit set, `ús` and `úe`) mean "selection start" and "selection end". For example, if you want to match the *second* digit of a two digit combo, you could do this:
 
