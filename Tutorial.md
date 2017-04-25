@@ -1,12 +1,12 @@
 V is an evolution of vim, which is most definitely *not* a programming language. It's an editor. Because of this, programming in V will be unlike any other language you have learned before. There are some terminologies you'll need to learn (*buffer*, *cursor*, *movements*, *operators*, *modes* etc.), and using it can be confusing or difficult at times. However, it's also extremely fun to program in.
 
-If you are unfamiliar with vim, the best way to get started learning V is by learning vim. If you are on OS X or Linux, it is probably already installed for you. If you are on Windows, you can install it from [here](http://www.vim.org/download.php). Once you have vim installed, type `vimtutor` at the commandline to start learning vim. This is a ~20~ minute lesson, and goes over the basics of editing text in the vim editor.
+If you are unfamiliar with vim, the best way to get started learning V is by learning vim. If you are on OS X or Linux, it is probably already installed for you. If you are on Windows, you can install it from [here](http://www.vim.org/download.php). Once you have vim installed, type `vimtutor` at the commandline to start learning vim. This is roughly a 20 minute lesson, and goes over the basics of editing text in the vim editor.
 
 If you *are* familiar with vim, the best way to start learning V is to go over the [official list of commands.](https://github.com/DJMcMayhem/V/wiki/Normal-Mode-Commands)
 
 If you would rather not install or learn vim, you may also go over this tutorial, which may not be as complete as vimtutor, but will approach things in a more code-golf oriented way.
 
-#1.0, The Basics
+# 1.0, The Basics
 
 First, let's talk about how V takes input and output. It's really quite simple. At the start of a V program, all input is loaded into the *buffer*, which is really just something that holds text. Every character is treated exactly the same, so newlines/quote characters, whitespace etc. take up exactly the same space as any other character. Because of this, V is a *2D* language; if the input is two lines, two lines are loaded into the buffer.
 
@@ -14,7 +14,7 @@ During the program, most of the commands will cause the text in the buffer to ch
 
 Then, when the program is done running, all of the text in the buffer is printed. This leads to one of the cool properties of V, and our first program: [The cat program](https://tio.run/nexus/v#DcohDoAwDAVQ31N8POMUYFAIgm9IyRrKttDB9QdPv9baKHxj64kWE3aB7DGDzZAP1CjQVJ46EE2vJOgBrVAH73d2x/VY1WIC0yT@rzVyOr0jwi@Ecf4A). In V, the empty program *is* a cat program. All input is implicitly sent to the buffer, nothing changes the buffer, and then everything in the buffer is implicitly printed.
 
-#1.1, Normal and Insert mode
+# 1.1, Normal and Insert mode
 
 Vim (and by extension, V) has four *modes*: *Normal, Insert, Command, and Visual*. What this means, is that every character does something different depending on what mode V is currently in. To start with, we'll focus on the two modes that are most useful and important: *Normal* and *Insert*. Normal mode is the default. When the program starts it is in normal mode, most of the powerful commands are in normal mode, and before the program ends V implicitly leaves whatever mode it is in to return to normal mode. In normal mode, every keystroke is a command of sorts, whether it's a motion, an operator, or a key that sends you to a new mode. Once you enter insert mode, these keys stop being commands, and start being characters. In fact, in insert mode every single printable ASCII character is just that, a character. This allows us to write things into the buffer using insert mode.
 
@@ -71,7 +71,7 @@ Pressing 'I' would put the cursor here:
 
         |Four leading spaces!
 
-#1.2, Motions
+# 1.2, Motions
 
 Some Normal-mode commands can move the location of the cursor without having any effect on the text in the buffer. These are called "motions". The most basic motions are 'h', 'j', 'k', and 'l'. These correspond to:
 
@@ -137,7 +137,7 @@ The uppercase variations of these characters work the same, but in reverse. So '
 
 One interesting thing about motions is that nearly every single one of them takes a *count*. So if you would like to move the cursor 5 keys to the right, you could do `lllll`, but it's much more efficient to do `5l`. This is something very important to remember, since the concepts of counts will come up many different times as you use V.
 
-#1.3, Operators
+# 1.3, Operators
 
 Here is where everything comes together, and the beauty of of vim starts to really become obvious. An operator is a command that changes text, but the interesting thing is that none of them do anything on their own. For example, `d` is an operator that stands for 'delete', but on it's own, it does nothing. That's because every operator takes a motion as an argument. Let's look at some examples:
 
