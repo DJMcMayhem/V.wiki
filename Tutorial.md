@@ -92,7 +92,7 @@ Another very useful motion is `w`, which will move forward one word. As far as v
     second 'w'--|     |
     third 'w'---------|
 
-Sometimes this behavior is not desired. In that case, you can move by *WORDS*, not *words*. In Vim, a *WORD* is any sequence of non-whitespace characters, seperated by whitespace. Going back to our previous example:
+Sometimes this behavior is not desired. In that case, you can move by *WORDS*, not *words*. In Vim, a *WORD* is any sequence of non-whitespace characters, separated by whitespace. Going back to our previous example:
 
           hello.world foo
     start ^           ^
@@ -112,7 +112,7 @@ Other motions operate on words too. Here are all of the word-based motions:
 Here are some other various motions that you will find very useful:
 
     $   " To the end of the current line
-    |   " To the beggining of the current line
+    |   " To the begining of the current line
     ^   " To the first non-whitespace character of the current line
     +   " To the first non-whitespace character on the next line
     -   " To the first non-whitespace character on the previous line
@@ -124,14 +124,14 @@ If you are familiar with vim, you might have noticed that I recommend `|` to go 
 
 There are some more custom motions (custom as in they work in V but not in vim) that you can find [on this wiki-page](https://github.com/DJMcMayhem/V/wiki/Motions).
 
-Another set of motions that are useful are the 'f' and 't' motions. The mnemonics are "(f)ind" and "(t)il" (as in, *until*). Both of these motions take an argument, a character, and move forward until the next occurence of that character. 'f' will move the cursor *on* to that character, and 't' will move the cursor to right before that character. For example:
+Another set of motions that are useful are the 'f' and 't' motions. The mnemonics are "(f)ind" and "(t)il" (as in, *until*). Both of these motions take an argument, a character, and move forward until the next occurrence of that character. 'f' will move the cursor *on* to that character, and 't' will move the cursor to right before that character. For example:
 
           Hello world
     Start ^    ^^
     'tw' ------||
     'fw' -------|
 
-The uppercase variations of these characters work the same, but in reverse. So 'F' will move the cursor *backwards* until the previous occurence of "char", and 'T' will move the cursor backwards until right after the previous occurence of "char".
+The uppercase variations of these characters work the same, but in reverse. So 'F' will move the cursor *backwards* until the previous occurrence of "char", and 'T' will move the cursor backwards until right after the previous occurrence of "char".
 
 <h2>Counts</h2>
 
@@ -143,7 +143,7 @@ Here is where everything comes together, and the beauty of of vim starts to real
 
     dw    " Delete a word
     d$    " Delete everything until the end of this line
-    dfw   " Delete everyhting up to (and including) the next 'w' on this line
+    dfw   " Delete everything up to (and including) the next 'w' on this line
     dj    " Delete one line down (this current line and the next line)
     dl    " Delete one letter
 
@@ -151,7 +151,7 @@ In each of these cases, the second character (or two) behaves exactly as if it w
 
     yw    " Yank a word
     y$    " Yank everything until the end of this line
-    yfw   " Yank everyhting up to (and including) the next 'w' on this line
+    yfw   " Yank everything up to (and including) the next 'w' on this line
     yj    " Yank one line down (this current line and the next line)
     yl    " Yank one letter
 
@@ -159,7 +159,7 @@ Similarly, the duplicate operator, which is `ä`, or `<M-d>` will make an extra 
 
     äw    " Duplicate a word
     ä$    " Duplicate everything until the end of this line
-    äfw   " Duplicate everyhting up to (and including) the next 'w' on this line
+    äfw   " Duplicate everything up to (and including) the next 'w' on this line
     äj    " Duplicate one line down (this current line and the next line)
     äl    " Duplicate one letter
 
