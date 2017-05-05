@@ -112,7 +112,7 @@ Other motions operate on words too. Here are all of the word-based motions:
 Here are some other various motions that you will find very useful:
 
     $   " To the end of the current line
-    |   " To the begining of the current line
+    |   " To the beginning of the current line
     ^   " To the first non-whitespace character of the current line
     +   " To the first non-whitespace character on the next line
     -   " To the first non-whitespace character on the previous line
