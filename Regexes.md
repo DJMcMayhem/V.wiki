@@ -127,4 +127,5 @@ Since `ä` is `<M-d>` and expands to `\d`, and `ú` is `<M-z>` and expands to `\
 | 0x84 | `[^` |
 | 0x85 | `\ze` |
 | 0x87 | `\{-}` |
+| 0x88 | `\(.\)` |
 | 0x93 | `\zs` |
