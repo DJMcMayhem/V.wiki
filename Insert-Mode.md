@@ -2,20 +2,12 @@ Certain commands only do things while in insert mode. A list of insert mode mapp
 
 | Name | Mnemonic | Description |
 |------|----------|-------------|
-| `¬{char1}{char2}` | `<M-,>` | Insert every character in the range `[char1 - char2]`. For example, `¬az` will insert the lowercase alphabet, and `¬<C-a>}` will insert all of printable ASCII.
+| `¬{char1}{char2}` | `<M-,>` | Insert every character in the range `[char1 - char2]`. For example, `¬az` will insert the lowercase alphabet, and `¬<space>}` will insert all of printable ASCII.
 
 #Repchar
 
-One of the best insert commands is "repchar". The mnemonics are `<M-1>`, `<M-2>`, `<M-3>`... and they make *n* copies of the next character to be typed. Currently this doesn't work with two digit numbers (although I may change this in the future). Here are all of the repchar commands currently implemented:
+One of the best insert commands is "repchar". The mnemonics are `<M-1>`, `<M-2>`, `<M-3>`... and they make *n* copies of the next character to be typed. For example, typing `<M-5>a` in insert will insert the letter 'a' 5 times.
 
-| char | Mnemonic | Number of repeats |
-|------|----------|-------------------|
-| `±` | `<M-1>` | 10 |
-| `²` | `<M-2>` | 20 |
-| `³` | `<M-3>` | 3  |
-| `´` | `<M-4>` | 4  |
-| `µ` | `<M-5>` | 5  |
-| `¶` | `<M-6>` | 6  |
-| `·` | `<M-7>` | 7  |
-| `¸` | `<M-8>` | 8  |
-| `¹` | `<M-9>` | 9  |
+These also work with two digit numbers, so for example, `<M-1><M-2>a` would insert 12 'a's. They can also be called from normal mode.
+
+Since it never makes sense to call `<M-1>a` (since `a` is shorter) this will special case to inserting 10 'a's. Taking advantage of this can save one byte when you want 10 of a character.
