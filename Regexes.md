@@ -37,17 +37,7 @@ This is two extraneous slashes just to specify that the operation is global. In 
 
 And the `//g` will be filled in for you.
 
-<h2>Global</h2>
-
-Our last regex-based command is "global". This command applies a set of V-commands to every line that matches a given regex. The syntax is
-
-    <command><regex>/<commands>
-
-The two commands are `ç` (Mnemonic: `<M-g>`) and `Ç` (Mnemonic: `<M-G>`). They are functionally equivalent except that `Ç` is backwards. That is, whereas `ç` applies commands to every matching line, `Ç` applies commands to all non-matching lines.
-
-If you are familiar with vim's "Global" command, it is worth noting that V's global command defaults to normal mode commands, not ex commands.
-
-# Sort
+<h2>Sort</h2>
 
 Sorting in vim is done using the `:sort` command. By default, all lines are sorted by ASCII values. There are some flags that allow you to change the sorting behavior. A good overview of the available flags can be found [here](http://vimdoc.sourceforge.net/htmldoc/change.html#:sort).
 
@@ -72,6 +62,24 @@ Note that you need to `/` to specify where the flags end and where the pattern s
 | `ú` | `<M-z>` | Sort, but you can specify flags and/or a pattern after you call it |
 | `Ú` | `<M-Z>` | Standard sort, shortcut of `:sort<cr>`|
 | `úú` | `<M-z><M-z>` | Sort the line |
+
+<h2>Count</h2>
+
+The *count* operator will replace a line with the number of matches of a certain regex. The sort command is `ø`, or `<M-x>`. You can also use the uppercase variant, `Ø`, or `<M-X>`, which replaces the entire buffer with the number of matches of a given regex.
+
+The syntax is simply:
+
+    ø<regex>
+
+<h2>Global</h2>
+
+Our last regex-based command is "global". This command applies a set of V-commands to every line that matches a given regex. The syntax is
+
+    <command><regex>/<commands>
+
+The two commands are `ç` (Mnemonic: `<M-g>`) and `Ç` (Mnemonic: `<M-G>`). They are functionally equivalent except that `Ç` is backwards. That is, whereas `ç` applies commands to every matching line, `Ç` applies commands to all non-matching lines.
+
+If you are familiar with vim's "Global" command, it is worth noting that V's global command defaults to normal mode commands, not ex commands.
 
 # Magicness
 
