@@ -130,7 +130,7 @@ Since `ä` is `<M-d>` and expands to `\d`, and `ú` is `<M-z>` and expands to `\
 | Hex value | Regex |
 |-----------|-------|
 | 0x81 | `.*` |
-| 0x82 | `.+` |
+| 0x82 | `.\+` |
 | 0x83 | `.\{-}` |
 | 0x84 | `[^` |
 | 0x85 | `\ze` |
