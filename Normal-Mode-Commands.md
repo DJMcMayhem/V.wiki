@@ -15,6 +15,10 @@
 | `î{commands}<cr>` | `<M-n>` | Execute `{commands}` on current line. Synonym of `:norm <commands>` |
 | `­­­­­­­-­` | `<M-->` | Decrement the current count |
 | `«` | `<M-+>` | Increment the current count |
+| `Û` | `<M-[>` | Set count to current line number |
+| `Ý` | `<M-]>` | Set count to current column number |
+| `û` | `<M-{>` | Set count to number of lines in buffer |
+| `ý` | `<M-}>` | Set count to number of columns in the current line |
 | `Ù` | `<M-Y>` | Duplicate the current line *below* the cursor. Directly equivalent to `Yp`
 | `ï` | `<M-o>` | Insert `{count}` newline below the cursor **without** going into insert mode. Synonym of `o<ESC>`
 | `Ï` | `<M-O>` | Insert `{count}` newline above the cursor **without** going into insert mode. Synonym of `O<ESC>`
