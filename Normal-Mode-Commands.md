@@ -26,4 +26,5 @@
 | `Ð` | `<M-P>` | "Replace-PASTE". Paste the specified register *over* the text currently in the buffer, before the cursor position.
 | `{count}gó` | `<M-s>` | Sleep for 100 milliseconds if `{count}` is not given, otherwise sleeps for `{count}` milliseconds |
 | `{count}gÓ` | `<M-S>` | Sleep for 500 milliseconds if `{count}` is not given, otherwise sleeps for `{count}*100` milliseconds |
-| `¢` | `<M-">` | Go to the most recent set mark
+| `¢` | `<M-">` | Go to the most recent set mark |
+| `æ{motion}` | `<M-f>` | Reverse `{motion}` |
